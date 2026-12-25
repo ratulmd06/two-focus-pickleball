@@ -10,13 +10,12 @@ A phone-first pickleball practice tracker for two partners. Each person keeps pr
 
 ## At a glance
 
-|                |                                                                                       |
-| -------------- | ------------------------------------------------------------------------------------- |
-| **What it is** | An installable web app for two people, designed for the phone                         |
-| **Front end**  | React, TypeScript, Vite (through vinext, which runs Next.js-style apps on Cloudflare) |
-| **Back end**   | Cloudflare Workers and D1, a hosted SQLite                                            |
-| **Offline**    | IndexedDB keeps the last synced data and a queue of changes                           |
-| **Quality**    | Rule, API and browser tests, which must all pass before the demo is published         |
+| What it is    | An installable web app for two people, designed for the phone                         |
+| ------------- | ------------------------------------------------------------------------------------- |
+| **Front end** | React, TypeScript, Vite (through vinext, which runs Next.js-style apps on Cloudflare) |
+| **Back end**  | Cloudflare Workers and D1, a hosted SQLite                                            |
+| **Offline**   | IndexedDB keeps the last synced data and a queue of changes                           |
+| **Quality**   | Rule, API and browser tests, which must all pass before the demo is published         |
 
 ## What it does
 
