@@ -1,0 +1,5 @@
+CREATE TABLE `tracker` (
+	`owner` text PRIMARY KEY NOT NULL,
+	`version` integer DEFAULT 0 NOT NULL,
+	`data` text NOT NULL
+);

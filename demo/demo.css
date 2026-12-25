@@ -1,0 +1,41 @@
+.demo-bar {
+  background: #193e31;
+  color: #e6eddf;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 10px 20px 12px;
+}
+.demo-bar p,
+.demo-bar div {
+  max-width: 584px;
+  margin: 0 auto;
+}
+.demo-bar a {
+  color: #d9ed8d;
+}
+.demo-bar div {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.demo-bar button {
+  min-height: 40px;
+  padding: 0 13px;
+  border: 1px solid #ffffff40;
+  border-radius: 20px;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.demo-bar button[aria-pressed='true'] {
+  background: #d9ed8d;
+  border-color: #d9ed8d;
+  color: #193b30;
+  font-weight: 700;
+}
+.demo-people {
+  display: flex;
+  gap: 4px;
+  margin-right: auto;
+}

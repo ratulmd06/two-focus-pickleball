@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-demo/
+.next/
+.vinext/
+.wrangler/
+.sites-runtime/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.dev.vars*
+test-results/
+playwright-report/
+.DS_Store

@@ -1,0 +1,5 @@
+package-lock.json
+drizzle/
+dist/
+dist-demo/
+scripts/sites-vite-plugin.ts
